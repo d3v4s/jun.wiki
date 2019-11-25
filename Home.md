@@ -3,11 +3,11 @@
 Jutilas is a Java library, for running only one instance of your Java application
 
 ## [Classes]()
-* [Jun]()
+* [Jun](https://github.com/d3v4s/jun/wiki/Class-Jun)
 
 ***
 
-## [Exceptions]()
-* [ApplicationException]()
-* [FileLockException]()
-* [SystemException]()
+## [Exceptions](https://github.com/d3v4s/jun/wiki/Exceptions)
+* [ApplicationException](https://github.com/d3v4s/jun/wiki/Exceptions#applicationexception)
+* [FileLockException](https://github.com/d3v4s/jun/wiki/Exceptions#fileLockexception)
+* [SystemException](https://github.com/d3v4s/jun/wiki/Exceptions#systemexception)
