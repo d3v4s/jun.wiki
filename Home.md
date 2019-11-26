@@ -1,6 +1,6 @@
 # JUN WIKI
 
-Jutilas is a Java library, for running only one instance of your Java application
+Jun is a Java library, for running only one instance of your Java application
 
 ## [Classes]()
 * [Jun](https://github.com/d3v4s/jun/wiki/Class-Jun)
