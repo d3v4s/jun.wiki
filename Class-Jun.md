@@ -1,6 +1,6 @@
 # Jun
 
-Jun is the class with which you can run a single instance of the application.
+Jun is the class with which you can run a single instance of the application.  
 This class implements the singleton pattern, so to get the Jun instance you need to use the `getInstance()` method.
 > Example: `Jun.getInstance()`.
 
