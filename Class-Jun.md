@@ -4,6 +4,8 @@ Jun is the class with which you can run a single instance of the application.
 This class implements the singleton pattern, so to get the Jun instance you need to use the `getInstance()` method.
 > Example: `Jun.getInstance()`.
 
+View the [examples](https://github.com/d3v4s/jun/tree/master/jun/examples/jun))
+
 ## Methods
 
 * [void tryLock(String path)](#void-trylockstring-path)
@@ -12,7 +14,6 @@ This class implements the singleton pattern, so to get the Jun instance you need
 * [void tryLock()](#void-trylock)
 * [void unlock()](#void-unlock)
 * [void forceLock()](#void-forcelock)
-
 
 ***
 
