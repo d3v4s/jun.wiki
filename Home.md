@@ -4,7 +4,7 @@ Jun is a Java library, for running only one instance of your Java application
 
 Download [releases](https://github.com/d3v4s/jun/releases)
 
-## [Classes]()
+## [Classes](https://github.com/d3v4s/jun/wiki/Classes)
 * [Jun](https://github.com/d3v4s/jun/wiki/Class-Jun)
 
 ***
