@@ -6,12 +6,12 @@ This class implements the singleton pattern, so to get the Jun instance you need
 
 ## Methods
 
-* [void tryLock(String path)](#)
-* [void unlock(String path)](#)
-* [void forceLock(String path)](#)
-* [void tryLock()](#)
-* [void unlock()](#)
-* [void forceLock()](#)
+* [void tryLock(String path)](#void-trylockstring-path)
+* [void unlock(String path)](#void-unlockstring-path)
+* [void forceLock(String path)](#void-forcelockstring-path)
+* [void tryLock()](#void-trylock)
+* [void unlock()](#void-unlock)
+* [void forceLock()](#void-forcelock)
 
 
 ***
@@ -81,7 +81,7 @@ This method force the lock on the file.
 
 This method try to lock the instance. It search in the _default file_, to check that there is no other instance running.  
 Use this at the start of your application.
-> The _default file_ is 'single.instance.app' file in the current working directory
+> The _default file_ is 'single.instance.app' file in the current working directory.
 
 **Exceptions:**
 * **IOException**, exception raised if an I/O error is returned while working on the file
@@ -104,7 +104,7 @@ Use this at the start of your application.
 
 This method unlock the _default file_, and allows the execution of a new instance.  
 Use this method in the final part of the main code.
-> The _default file_ is 'single.instance.app' file in the current working directory
+> The _default file_ is 'single.instance.app' file in the current working directory.
 
 > Example:
 > ```java
@@ -117,7 +117,7 @@ Use this method in the final part of the main code.
 > `throws IOException, FileLockException`
 
 This method force the lock on the _default file_.
-> The _default file_ is 'single.instance.app' file in the current working directory
+> The _default file_ is 'single.instance.app' file in the current working directory.
 
 **Exceptions:**
 * **IOException**, exception raised if an I/O error is returned while working on the file
