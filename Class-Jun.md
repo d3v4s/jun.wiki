@@ -30,9 +30,9 @@ Use this at the start of your application.
 * **path**, path to the lock file
 
 **Exceptions:**
-* **IOException**, exception raised if an I/O error is returned while working on the file
-* **ApplicationException**, exception raised if an instance of the application is already running
-* **SystemException**, exception raised if the searching for the pid return an error
+* **IOException**, exception thrown if an I/O error is returned while working on the file
+* **ApplicationException**, exception thrown if an instance of the application is already running
+* **SystemException**, exception thrown if the searching for the pid return an error
 
 > Example:
 > ```java
@@ -66,8 +66,8 @@ This method force the lock on the file.
 * **path**, path to the lock file to be forced
 
 **Exceptions:**
-* **IOException**, exception raised if an I/O error is returned while working on the file
-* **FileLockException**, exception raised if an error is returned while locking the file
+* **IOException**, exception thrown if an I/O error is returned while working on the file
+* **FileLockException**, exception thrown if an error is returned while locking the file
 
 > Example:
 > ```java
@@ -82,9 +82,9 @@ Use this at the start of your application.
 > The _default file_ is 'single.instance.app' file in the current working directory.
 
 **Exceptions:**
-* **IOException**, exception raised if an I/O error is returned while working on the file
-* **ApplicationException**, exception raised if an instance of the application is already running
-* **SystemException**, exception raised if the searching for the pid return an error
+* **IOException**, exception thrown if an I/O error is returned while working on the file
+* **ApplicationException**, exception thrown if an instance of the application is already running
+* **SystemException**, exception thrown if the searching for the pid return an error
 
 > Example:
 > ```java
@@ -114,8 +114,8 @@ This method force the lock on the _default file_.
 > The _default file_ is 'single.instance.app' file in the current working directory.
 
 **Exceptions:**
-* **IOException**, exception raised if an I/O error is returned while working on the file
-* **FileLockException**, exception raised if an error is returned while locking the file
+* **IOException**, exception thrown if an I/O error is returned while working on the file
+* **FileLockException**, exception thrown if an error is returned while locking the file
 
 > Example:
 > ```java
