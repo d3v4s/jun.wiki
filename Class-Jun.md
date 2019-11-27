@@ -44,8 +44,6 @@ Use this at the start of your application.
 > }
 > ```
 
-***
-
 #### `void unlock(String path)`
 
 This method unlock the file, and allows the execution of a new instance.  
@@ -58,8 +56,6 @@ Use this method in the final part of the main code.
 > ```java
 > Jun.getInstance().unlock("file.lock");
 > ```
-
-***
 
 #### `void forceLock(String path)`
 > `throws IOException, FileLockException`
@@ -77,8 +73,6 @@ This method force the lock on the file.
 > ```java
 > Jun.getInstance().forceLock("file.lock");
 > ```
-
-***
 
 #### `void tryLock()`
 > `throws IOException, ApplicationException, SystemException`
@@ -102,8 +96,6 @@ Use this at the start of your application.
 > }
 > ```
 
-***
-
 #### `void unlock()`
 
 This method unlock the _default file_, and allows the execution of a new instance.  
@@ -114,8 +106,6 @@ Use this method in the final part of the main code.
 > ```java
 > Jun.getInstance().unlock();
 > ```
-
-***
 
 #### `void forceLock()`
 > `throws IOException, FileLockException`
