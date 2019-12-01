@@ -1,9 +1,9 @@
-# [Home](https://github.com/d3v4s/jun/wiki)
+# [Home](Home)
 
-## [Classes](https://github.com/d3v4s/jun/wiki/Classes)
-* [Jun](https://github.com/d3v4s/jun/wiki/Class-Jun)
+## [Classes](Classes)
+* [Jun](Class-Jun)
 
-## [Exceptions](https://github.com/d3v4s/jun/wiki/Exceptions)
-* [ApplicationException](https://github.com/d3v4s/jun/wiki/Exceptions#applicationexception)
-* [FileLockException](https://github.com/d3v4s/jun/wiki/Exceptions#fileLockexception)
-* [SystemException](https://github.com/d3v4s/jun/wiki/Exceptions#systemexception)
+## [Exceptions](Exceptions)
+* [ApplicationException](Exceptions#applicationexception)
+* [FileLockException](Exceptions#fileLockexception)
+* [SystemException](Exceptions#systemexception)
